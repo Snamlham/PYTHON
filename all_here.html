@@ -1,0 +1,525 @@
+<!-- HTML-TABLE_EXERCISE -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Table</title>
+
+    <style>
+        table {
+            height: 200px;
+            width: 70%;
+            text-align: center;
+            border-color: red;
+            margin: auto;
+            border-style: bold;
+
+        }
+
+        table, th td {
+            border-collapse: collapse;
+        }
+
+        .head {
+            background-color: lightgrey;
+        }
+
+        #WTD {
+             background-color:  #a7d9ed; 
+        }
+        #AD {
+            background-color: #fcfcaf;
+        }
+        #linux {
+            background-color: #a7e2a7; 
+        }
+        #python {
+            background-color: #f7a0a0;
+        }
+
+        .title {
+            text-align: center;
+            font-style: italic;
+            font-weight: bold;
+            color: red;
+            font-size: larger;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="title">Time Table</div>
+
+    <br>
+
+    <table border="1">
+        <tr>
+            <th class="head">Days/Time</th>
+            <th class="head">08:00 - 10:00</th>
+            <th class="head">10:00 - 12:00</th>
+            <th class="head">13:00 - 15:00</th>
+            <th class="head">15:00 - 17:00</th>
+        </tr>
+        <tr>
+            <th class="head">Monday</th>
+            <td id="WTD">WTD</td>
+            <td rowspan="5" id="AD">Active Directory</td>
+            <td rowspan="2" colspan="2" id="python">Python</td>
+        </tr>
+        <tr>
+            <th class="head">Tuesday</th>
+            <td id="linux">Linux</td>
+        </tr>
+        <tr>
+            <th class="head">Wednesday</th>
+            <td id="python">Python</td>
+            <td id="WTD">WTD</td>
+            <td id="linux">Linux</td>
+        </tr>
+        <tr>
+            <th class="head">Thursday</th>
+            <td rowspan="2" id="WTD">WTD</td>
+            <td colspan="2" id="linux">Linux</td>
+        </tr>
+        <tr>
+            <th class="head">Friday</th>
+            <td id="WTD">WTD</td>
+            <td id="linux">Linux</td>
+        </tr>
+    </table>
+</body>
+</html>
+
+
+<!-- FORM_ELEMENTS -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form exercise</title>
+</head>
+<body>
+    <div>
+        <form>
+            <fieldset>
+                <legend>Login</legend> 
+                <label for="username">Username</label><br>
+                <input type="email" id="email" name="email"><br>
+
+                <label for="password">Password</label><br>
+                <input type="password" id="pwd" name="password"><br>
+            </fieldset>
+        </form>
+     
+        <form>
+            <fieldset>
+                <legend>Gender</legend>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+            </fieldset>
+        </form>
+
+        <form>
+            <fieldset>
+                <legend>Programming Skill</legend>
+                <input type="checkbox" id="program1" name="program1" value="Java">
+                <label for="program1">Java</label>
+
+                <input type="checkbox" id="program2" name="program2" value="C++">
+                <label for="program2">C++</label>
+
+                <input type="checkbox" id="program3" name="program3" value="C#">
+                <label for="program3">C#</label>
+            </fieldset>
+        </form>
+
+        <form>
+            <fieldset>
+                <legend>Fruit</legend>
+                <label for="fruit">Choose a fruit:</label>
+                <select id="fruit" name="fruit">
+                    <option value="banana">Banana</option>
+                    <option value="apple">Apple</option>
+                    <option value="mango">Mango</option>
+                    <option value="orange">Orange</option>
+                </select>
+            </fieldset>
+        </form>
+        <form>
+            <textarea rows="10" cols="30" placeholder="Enter your comment here"></textarea><br>
+            <input type="submit" value="SEND">
+            <input type="reset" value="RESET">
+
+        </form>
+
+    </div>
+
+
+</body>
+</html>
+
+<!-- ORDERED HTML -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordered</title>
+    <style>
+        ol {
+            background-color: antiquewhite;
+            list-style-type: lower-alpha;
+        }
+    
+    </style>
+</head>
+<body>
+    <div>
+        <h5>My Favourate Movies</h5>
+        <ol>
+            <li>Iron man</li>
+            <li>Spider man</li>
+            <li>Notebook</li>
+            <li>Thor</li>
+            <li>Playful Kiss</li>
+        </ol>
+    </div>
+    
+</body>
+</html>
+
+
+<!-- DESCRIPTION HTML -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Description</title>
+</head>
+<body>
+    <div>
+        <dl>
+            <dt>Coffee</dt>
+            <dd>Black hot drink</dd>
+            <dt>Milk</dt>
+            <dd>White cold drink</dd>
+        </dl>
+    </div>
+    
+</body>
+</html>
+
+
+<!-- UNORDERED HTML -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unorederd</title>
+    <style>
+        ul {
+            list-style-type: circle;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h5>My Favourate Movies</h5>
+        <ul>
+         <li>Iron man</li>
+            <li>Spider man</li>
+            <li>Notebook</li>
+            <li>Thor</li>
+            <li>Playful Kiss</li>
+        </ul>
+    </div>
+    
+</body>
+</html>
+
+
+
+<!-- Multiplication tables Javascript-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplication Table</title>
+</head>
+<body>
+    <p id="para1"></p>
+    <button onclick="showTable()">Show Table</button>
+
+    <script>
+        function showTable() {
+            let num = prompt("Enter a number:");  
+            let result = document.getElementById("para1");
+            result.innerHTML = ""; 
+
+            for (let i = 1; i <= 10; i++) {
+                result.innerHTML += num + " x " + i + " = " + (num * i) + "<br>";
+            }
+        }
+    </script>
+</body>
+</html>
+
+<!-- bear hover -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bear Hover</title>
+<style>
+    body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .container {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+    img {
+        width: 200px;
+        cursor: pointer;
+    }
+    h3 {
+        margin-top: 20px;
+        display: none;
+        color: black;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <img id="sideImg" src="../img/smile.jpg" alt="Side">
+    <img id="bearImg" src="../img/bear.jpg" alt="Bear">
+</div>
+<h3 id="warningText">Don't touch my bear!</h3>
+
+<script>
+    let bearImg = document.getElementById('bearImg');
+    let sideImg = document.getElementById('sideImg');
+    let warningText = document.getElementById('warningText');
+
+    let smile = "../img/smile.jpg";
+    let cry = "../img/cry.jpg";
+    let laugh = "../img/laugh.jpg";
+    let isLaughing = false;
+
+    sideImg.src = smile;
+
+    function changeFace(isHovering) {
+        if (isHovering && !isLaughing) {
+            sideImg.src = cry;
+            warningText.textContent = "Don't touch my bear!";
+            warningText.style.display = 'block';
+        } else if (!isHovering && !isLaughing) {
+            sideImg.src = smile;
+            warningText.style.display = 'none';
+        }
+    }
+
+    function toggleLaugh() {
+        if (isLaughing) {
+            sideImg.src = smile;
+            warningText.style.display = 'none';
+            isLaughing = false;
+        } else {
+            sideImg.src = laugh;
+            warningText.textContent = "It makes me laugh!";
+            warningText.style.display = 'block';
+            isLaughing = true;
+        }
+    }
+
+    bearImg.addEventListener('mouseenter', function() {
+        changeFace(true);
+    });
+
+    bearImg.addEventListener('mouseleave', function() {
+        changeFace(false);
+    });
+
+    sideImg.addEventListener('dblclick', function() {
+        toggleLaugh();
+    });
+</script>
+
+</body>
+</html>
+
+
+
+<!-- SWITCH -->
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sheep Counter</title>
+  <script src="../js/sheep.js"></script>
+</head>
+<body>
+  <h1>Enter a number (1–5)</h1>
+  <button onclick="askNumber()">Prompt</button>
+
+  <p id="result"></p>
+  
+</body>
+</html>
+
+<!-- SHEEP.js -->
+function askNumber() {
+  const num =parseInt(prompt("Enter a number from 1 to 5:"), 10);
+
+  let text = "";
+  switch (num) {
+    case 1: text = "1 sheep"; break;
+    case 2: text = "2 sheep"; break;
+    case 3: text = "3 sheep"; break;
+    case 4: text = "4 sheep"; break;
+    case 5: text = "5 sheep"; break;
+    default: text = "Please enter a number between 1 and 5.";
+  }
+
+  document.getElementById("result").textContent = text;
+}
+
+<!-- EVENT_LISTENER -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Listener</title>
+</head>
+<body>
+    <button id="btn">Click Me</button>
+
+    <script>
+        let btn = document.getElementById("btn");
+        btn.addEventListener("click", showAlert);
+        btn.addEventListener("click", increaseFontSize);
+
+        function showAlert(){
+            alert("Button Clicked");
+        }
+        function increaseFontSize(){
+            btn.style.fontSize = "50px";
+        }
+    </script>
+</body>
+</html>
+
+<!-- FORM VALIDATION -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+</head>
+<body>
+    <form name="loginForm" action="#" onsubmit="return validateLoginForm()" method="post">
+        <label for="email">Email</label>
+        <input type="email" id="mail" name="email"> <br><br>
+
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" min="0" max="100"> <br><br>
+        <input type="submit" value="submit">    
+    </form>
+
+    <script>
+        function validateLoginForm(){
+            let lf = document.forms['loginForm'];
+
+            let email = lf['email'].value;
+            let age = lf['age'].value;
+
+            const pattern = /^[a-z0-9]+@jnec\.edu\.bt$/;
+            if (pattern.test(email)==false){
+                alert("Invalid email");
+                return false;
+            }
+            if (email == ""){
+                alert('Email cannot be empty');
+                return false;
+            }
+            if (age < 0 || age > 100){
+                alert('Age must be between 0 and 100');
+                return false;
+            }
+        }
+    </script>
+</body>
+</html>
+
+<!-- POPUP_BOX -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>popup boxes</title>
+</head>
+<body>
+    <button onclick="displayAlert()">click me</button>
+    <p id="para1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus voluptate quidem,
+    fugiat quo consectetur doloremque enim quos esse. Mollitia, fuga.</p>
+    <p id="para2"></p>
+    <button onclick="displayPrompt()">prompt</button>
+    <button onclick="displayConfirm()">confirm</button>
+    <script src="../js/script.js"></script>
+</body>
+</html>
+
+<!-- SCRIPT.JS -->
+function displayAlert(){
+    alert("This is an Alert");
+}
+function displayConfirm(){
+    if(confirm("ok")){
+        document.getElementById("para1").innerHTML = "You pressed ok";
+    }else{
+        document.getElementById("para1").innerHTML = "You pressed cancel";
+    }
+
+}
+function displayPrompt(){
+    let color = prompt("please enter your favorite color:", "Blue");
+    if(color != null || color == ""){
+        document.getElementById("para2").innerHTML = "You didn't enter anything!";
+    }else{
+        document.getElementById("para2").innerHTML = "Your favorite color is " + color;
+    }
+    
+
+}
+
+
+
+
+
+
+
